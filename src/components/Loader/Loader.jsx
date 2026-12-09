@@ -1,6 +1,6 @@
 import './Loader.css';
 
-function Loader() {
+function Loader(label) {
   return (
     <div className="loader" role="status" aria-live="polite">
       <span className="loader__reel" aria-hidden="true" />
